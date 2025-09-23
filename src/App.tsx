@@ -42,6 +42,7 @@ function App() {
           <Routes>
             {/* Public routes */}
             <Route path="/" element={<HomePage />} />
+            <Route path="/test123" element={<HomePage />} />
             <Route path="/search" element={<SearchPage />} />
             <Route path="/login" element={
               isAuthenticated ? <Navigate to="/dashboard" replace /> : <LoginPage />
